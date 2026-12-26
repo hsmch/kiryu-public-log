@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-23T21:06:46.183Z",
+  "generatedAt": "2026-12-26T21:03:56.638Z",
   "method": "claude-api",
   "entries": [
     {
@@ -16789,6 +16789,302 @@
       "billTitle": "「ホルムズ海峡封鎖等の影響による中小業者の緊急事態の打開を求める意見書」の国への送付を求める請願"
     },
     {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政"
+      ],
+      "billNumber": "報告第9号",
+      "billTitle": "専決処分（令和8年度桐生市一般会計補正予算（第3号））の承認を求めるについて"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "条例",
+        "財政"
+      ],
+      "billNumber": "議案第61号",
+      "billTitle": "桐生市市税条例の一部を改正する条例案"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "条例",
+        "財政"
+      ],
+      "billNumber": "議案第62号",
+      "billTitle": "桐生市都市計画税条例の一部を改正する条例案"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "条例",
+        "産業・観光"
+      ],
+      "billNumber": "議案第63号",
+      "billTitle": "桐生市地域経済牽引事業の促進による地域の成長発展の基盤強化のための固定資産税の課税の特例に関する条例の一部を改正する条例案"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "その他"
+      ],
+      "billNumber": "議案第64号",
+      "billTitle": "訴えの提起について"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "条例",
+        "子育て"
+      ],
+      "billNumber": "議案第65号",
+      "billTitle": "桐生市特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例案"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "条例",
+        "子育て"
+      ],
+      "billNumber": "議案第66号",
+      "billTitle": "桐生市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例案"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "条例",
+        "子育て"
+      ],
+      "billNumber": "議案第67号",
+      "billTitle": "桐生市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例案"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "条例"
+      ],
+      "billNumber": "議案第68号",
+      "billTitle": "桐生市印鑑条例の一部を改正する条例案"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "条例"
+      ],
+      "billNumber": "議案第69号",
+      "billTitle": "桐生市認可地縁団体印鑑条例の一部を改正する条例案"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政"
+      ],
+      "billNumber": "議案第70号",
+      "billTitle": "令和8年度桐生市一般会計補正予算（第4号）"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政",
+        "福祉・医療"
+      ],
+      "billNumber": "議案第71号",
+      "billTitle": "令和8年度桐生市介護保険事業特別会計補正予算（第1号）"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政",
+        "福祉・医療"
+      ],
+      "billNumber": "議案第72号",
+      "billTitle": "令和8年度桐生市後期高齢者医療事業特別会計補正予算（第1号）"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政",
+        "都市基盤"
+      ],
+      "billNumber": "議案第73号",
+      "billTitle": "令和8年度桐生市水道事業会計補正予算（第1号）"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政"
+      ],
+      "billNumber": "議案第74号",
+      "billTitle": "令和7年度桐生市歳入歳出決算の認定について"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政",
+        "都市基盤"
+      ],
+      "billNumber": "議案第75号",
+      "billTitle": "令和7年度桐生市水道事業会計未処分利益剰余金の処分について"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政",
+        "都市基盤"
+      ],
+      "billNumber": "議案第76号",
+      "billTitle": "令和7年度桐生市水道事業会計決算の認定について"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政",
+        "都市基盤"
+      ],
+      "billNumber": "議案第77号",
+      "billTitle": "令和7年度桐生市下水道事業会計未処分利益剰余金の処分について"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政",
+        "都市基盤"
+      ],
+      "billNumber": "議案第78号",
+      "billTitle": "令和7年度桐生市下水道事業会計決算の認定について"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政",
+        "環境"
+      ],
+      "billNumber": "議案第79号",
+      "billTitle": "令和7年度桐生市農業集落排水事業会計未処分利益剰余金の処分について"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政",
+        "環境"
+      ],
+      "billNumber": "議案第80号",
+      "billTitle": "令和7年度桐生市農業集落排水事業会計決算の認定について"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "財政"
+      ],
+      "billNumber": "議案第81号",
+      "billTitle": "令和8年度桐生市一般会計補正予算（第5号）"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "その他"
+      ],
+      "billNumber": "請願第14号",
+      "billTitle": "選択的夫婦別姓制度をただちに導入するための国会審議を求める意見書の提出についての請願"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "産業・観光"
+      ],
+      "billNumber": "請願第17号",
+      "billTitle": "「ホルムズ海峡封鎖等の影響による中小業者の緊急事態の打開を求める意見書」の国への送付を求める請願"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "その他"
+      ],
+      "billNumber": "請願第18号",
+      "billTitle": "日本政府に「非核三原則堅持を求める意見書」をあげる事の採択を求める請願"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "産業・観光"
+      ],
+      "billNumber": "請願第19号",
+      "billTitle": "ホルムズ海峡封鎖等の影響による中小業者の緊急事態の打開のため、直接支援の実施を求める請願"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "産業・観光"
+      ],
+      "billNumber": "請願第20号",
+      "billTitle": "「ホルムズ海峡封鎖等の影響による中小業者の緊急事態の打開を求める意見書」の国への送付を求める請願"
+    },
+    {
+      "type": "bill",
+      "sessionSlug": "r8-3-teireikai",
+      "session": "令和8年第3回定例会",
+      "tags": [
+        "福祉・医療",
+        "教育"
+      ],
+      "billNumber": "請願第21号",
+      "billTitle": "中学3年生および高校3年生相当の市民への新型コロナワクチン接種助成事業の再考を求める請願"
+    },
+    {
       "type": "question",
       "sessionSlug": "h27-2-teireikai",
       "session": "平成27年第2回定例会",
@@ -31401,6 +31697,320 @@
       ],
       "memberName": "山之内肇",
       "itemTitle": "草木類資源化の推進"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "防災・安全",
+        "都市基盤"
+      ],
+      "memberName": "小島強",
+      "itemTitle": "アンダーパスにおける冠水事故防止対策の強化について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "その他"
+      ],
+      "memberName": "周藤雅彦",
+      "itemTitle": "今後の市政運営について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "子育て",
+        "福祉・医療"
+      ],
+      "memberName": "久保田裕一",
+      "itemTitle": "子どもを望む方を全力で応援するまちの実現に向けて（不妊治療の充実）"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "子育て",
+        "福祉・医療"
+      ],
+      "memberName": "久保田裕一",
+      "itemTitle": "子どもを生み育てる方を全力で応援するまちの実現に向けて（産後ケアの充実）"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "福祉・医療",
+        "人事・組織"
+      ],
+      "memberName": "園田基博",
+      "itemTitle": "介護保険制度における課題を解決するシステム作り"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "教育",
+        "子育て"
+      ],
+      "memberName": "渡辺恒",
+      "itemTitle": "学校統廃合について   7月から8月にかけて実施した計9回の住民説明会とパブ"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "教育",
+        "都市基盤"
+      ],
+      "memberName": "渡辺恒",
+      "itemTitle": "市立小中学校と商業高校のエアコン、トイレの整備について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "産業・観光",
+        "財政"
+      ],
+      "memberName": "渡辺恒",
+      "itemTitle": "物価高騰対策について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "環境",
+        "産業・観光"
+      ],
+      "memberName": "佐藤光好",
+      "itemTitle": "桐生市の豊かな自然を活かす森林整備の推進について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "環境",
+        "防災・安全"
+      ],
+      "memberName": "工藤英人",
+      "itemTitle": "PFOS・PFOAについて（有機フッ素化合物[PFAS] の一種）"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "デジタル化",
+        "産業・観光"
+      ],
+      "memberName": "近藤芽衣",
+      "itemTitle": "行政データの信頼性とEBPMの推進について（観光統計を事例として）"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "教育"
+      ],
+      "memberName": "近藤芽衣",
+      "itemTitle": "次期学習指導要領を見据えたこれからの学校教育について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "防災・安全"
+      ],
+      "memberName": "辻正男",
+      "itemTitle": "感震ブレーカーの普及促進について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "福祉・医療",
+        "都市基盤"
+      ],
+      "memberName": "丹羽孝志",
+      "itemTitle": "公営合葬墓の整備について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "環境",
+        "都市基盤"
+      ],
+      "memberName": "丹羽孝志",
+      "itemTitle": "市内の地域集会所における照明のＬＥＤ化について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "子育て",
+        "福祉・医療"
+      ],
+      "memberName": "河原井始",
+      "itemTitle": "虐待死悲劇はなぜ繰り返されるのか"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "教育",
+        "子育て"
+      ],
+      "memberName": "河原井始",
+      "itemTitle": "『2025年度文部科学省問題行動不登校調査』について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "条例",
+        "議会運営"
+      ],
+      "memberName": "飯島英規",
+      "itemTitle": "民主主義の基礎、情報公開。桐生市情報公開条例は適正に運用されているか？部分公開、いわゆる黒塗り問題"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "子育て",
+        "教育"
+      ],
+      "memberName": "北川久人",
+      "itemTitle": "子どもの習い事を通じた可能性の拡大について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "教育",
+        "まちづくり"
+      ],
+      "memberName": "北川久人",
+      "itemTitle": "学校適正配置に伴う学校跡地の利活用について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "教育",
+        "人事・組織"
+      ],
+      "memberName": "関口直久",
+      "itemTitle": "市政執行について  1"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "防災・安全",
+        "産業・観光"
+      ],
+      "memberName": "関口直久",
+      "itemTitle": "有害鳥獣対策について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "教育",
+        "防災・安全"
+      ],
+      "memberName": "関口直久",
+      "itemTitle": "相生小学校の樹木等について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "都市基盤"
+      ],
+      "memberName": "福島賢一",
+      "itemTitle": "道路ネットワークの確立について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "都市基盤"
+      ],
+      "memberName": "岡部純朗",
+      "itemTitle": "都市計画道路小友線整備事業について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "環境",
+        "産業・観光"
+      ],
+      "memberName": "岡部純朗",
+      "itemTitle": "クビアカツヤカミキリ対策に関する現状と今後の方針について"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "産業・観光",
+        "まちづくり"
+      ],
+      "memberName": "山之内肇",
+      "itemTitle": "「文化財保存活用地域計画」の早期策定と、歴史的資源を活かしたまちづくりの促進"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "教育",
+        "まちづくり"
+      ],
+      "memberName": "山之内肇",
+      "itemTitle": "桐生市小中学校適正規模・適正配置を桐生市の教育の価値を高めることにつなげるために"
+    },
+    {
+      "type": "question",
+      "sessionSlug": "r8-4-teireikai",
+      "session": "令和8年第4回定例会",
+      "tags": [
+        "福祉・医療",
+        "条例"
+      ],
+      "memberName": "歌代公司",
+      "itemTitle": "成年後見制度の改正と周知について"
     }
   ],
   "model": "claude-haiku-4-5-20251001"
